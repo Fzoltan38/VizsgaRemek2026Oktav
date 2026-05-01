@@ -1,0 +1,5 @@
+-web api-t kivenni (SimpleToken-main)
+-nincs ppt
+-sql ből 2 van csak 1 kell
+-szemetes.txt nem kell
+-belepes - beleps2 melyik kell?
